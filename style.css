@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Background Image */
+body {
+    height: 100vh;
+    background: url("images/bg.jpg") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dark overlay for readability */
+.overlay {
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Glass effect container */
+.form-container {
+    width: 380px;
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    color: white;
+}
+
+/* Title */
+.title {
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+/* Toggle Buttons */
+.toggle-buttons button {
+    padding: 8px 18px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(45deg, #ff6ec4, #7873f5);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-buttons button:hover {
+    transform: scale(1.05);
+}
+
+/* Forms */
+.form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+}
+
+.form input {
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+/* Main Button */
+.main-btn {
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(45deg, #00f2fe, #4facfe);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    transform: scale(1.05);
+}
+
+.hidden {
+    display: none;
+}
